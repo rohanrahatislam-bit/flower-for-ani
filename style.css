@@ -1,0 +1,98 @@
+body {
+    background-color: #fdfdf0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.card-container {
+    text-align: center;
+    max-width: 400px;
+}
+
+.title {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.bouquet-area {
+    position: relative;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle-bg {
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    background-color: #e9edc9;
+    border-radius: 50%;
+    z-index: -1;
+}
+
+.flower {
+    font-size: 50px;
+    position: absolute; /* Ensures they can move around the bouquet-area */
+    animation: float 3s ease-in-out infinite;
+}
+
+/* Individual Flower Positions */
+.sunflower { top: 20px; left: 140px; font-size: 80px; z-index: 2; }
+.rose      { top: 60px; left: 60px; font-size: 60px; }
+.lily      { top: 120px; left: 150px; font-size: 70px; }
+.daisy     { top: 140px; left: 70px; font-size: 55px; } 
+.tulip     { top: 80px; left: 220px; font-size: 65px; } 
+
+.leaves { 
+    bottom: 20px; 
+    left: 140px; 
+    font-size: 60px; 
+    position: absolute; 
+}
+
+.sunflower { top: 40px; left: 100px; font-size: 80px; }
+.rose { top: 60px; right: 80px; font-size: 60px; }
+.lily { bottom: 80px; font-size: 70px; }
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.note-box {
+    background: white;
+    border: 2px solid #333;
+    padding: 20px;
+    margin-top: 30px;
+    text-align: left;
+    box-shadow: 5px 5px 0px #333;
+    animation: fadeIn 2s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.signature {
+    text-align: right;
+    font-weight: bold;
+    margin-top: 15px;
+}
+.music-btn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    background: #ffb703;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 20px;
+}
+
+.music-btn:hover {
+    background: #fb8500;
+}
